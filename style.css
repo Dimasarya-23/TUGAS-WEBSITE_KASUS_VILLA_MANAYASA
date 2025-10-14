@@ -1,0 +1,827 @@
+/* ===================================
+   VILLA MANAYASA - STYLESHEET
+   Teknologi Web Project
+   =================================== */
+
+
+/* === RESET & BASIC STYLES === */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+
+/* === CONTAINER === */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* === HEADER & NAVIGATION === */
+
+header {
+    background: linear-gradient(135deg, #444844 0%, #0b0c0a 100%);
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-size: 14px;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+
+/* Navigation Menu */
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.nav-menu li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.nav-menu li a.active {
+    background-color: rgba(255, 255, 255, 0.3);
+    font-weight: bold;
+}
+
+
+/* === HERO BANNER === */
+
+.hero-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('assets/hero-banner.jpg') center/cover no-repeat;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* === BUTTONS === */
+
+.btn-primary,
+.btn-secondary,
+.btn-small {
+    display: inline-block;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+}
+
+.btn-primary {
+    background-color: #2c5f2d;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #1f4520;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(44, 95, 45, 0.4);
+}
+
+.btn-secondary {
+    background-color: white;
+    color: #2c5f2d;
+    border: 2px solid #2c5f2d;
+}
+
+.btn-secondary:hover {
+    background-color: #2c5f2d;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.btn-small {
+    padding: 8px 20px;
+    font-size: 14px;
+}
+
+.btn-full {
+    width: 100%;
+}
+
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1fb855;
+    transform: translateY(-3px);
+}
+
+.btn-booking {
+    background-color: #003580;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn-booking:hover {
+    background-color: #002451;
+    transform: translateY(-3px);
+}
+
+.btn-contact {
+    background-color: #ff6b6b;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn-contact:hover {
+    background-color: #ee5252;
+    transform: translateY(-3px);
+}
+
+
+/* === MAIN CONTENT SECTIONS === */
+
+main {
+    padding: 40px 0;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #000000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+section p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+
+/* === PAGE HEADER === */
+
+.page-header {
+    background: linear-gradient(135deg, #000000 0%, #bcc9aa 100%);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    font-size: 30px;
+    opacity: 0.9;
+}
+
+
+/* === WELCOME SECTION === */
+
+.welcome-section {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+
+/* === ROOM GRID === */
+
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.room-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.room-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.room-card.featured {
+    border: 3px solid #2c5f2d;
+}
+
+.room-image {
+    height: 200px;
+    background: linear-gradient(135deg, #97bc62 0%, #2c5f2d 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.room-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.room-card h3 {
+    padding: 20px;
+    color: #2c5f2d;
+    font-size: 22px;
+}
+
+.room-card p {
+    padding: 0 20px;
+    text-align: center;
+}
+
+.room-features {
+    list-style: none;
+    padding: 20px;
+}
+
+.room-features li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.room-features li:last-child {
+    border-bottom: none;
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #ff6b6b;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* === FACILITIES GRID === */
+
+.facilities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.facility-item {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.facility-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.facility-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.facility-item h3 {
+    color: #2c5f2d;
+    margin-bottom: 10px;
+}
+
+
+/* === TWO COLUMN LAYOUT === */
+
+.two-column-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.column-text,
+.column-image,
+.column-list {
+    padding: 20px;
+}
+
+.column-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* === LISTS === */
+
+.benefits-list,
+.styled-list {
+    list-style-position: inside;
+    padding: 20px;
+}
+
+.benefits-list li,
+.styled-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.benefits-list li:last-child,
+.styled-list li:last-child {
+    border-bottom: none;
+}
+
+
+/* === TABLES === */
+
+.table-responsive {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.info-table thead {
+    background-color: #2c5f2d;
+    color: white;
+}
+
+.info-table th,
+.info-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.info-table tbody tr:hover {
+    background-color: #f1f8f4;
+}
+
+.info-table .featured-row {
+    background-color: #e8f5e9;
+    font-weight: bold;
+}
+
+
+/* === CONTACT SECTION === */
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.contact-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.contact-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    color: #2c5f2d;
+    margin-bottom: 10px;
+}
+
+
+/* === CONTACT FORM === */
+
+.contact-form-section .two-column-layout {
+    align-items: start;
+}
+
+.form-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form .form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.required {
+    color: #ff6b6b;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form input[type="date"],
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #2c5f2d;
+    box-shadow: 0 0 5px rgba(44, 95, 45, 0.3);
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: auto;
+}
+
+.checkbox-group label {
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+
+/* === MAP CONTAINER === */
+
+.map-container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+.address-box,
+.direction-box {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.address-box h3,
+.direction-box h3 {
+    color: #2c5f2d;
+    margin-bottom: 15px;
+}
+
+.map-embed {
+    margin: 20px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.map-embed img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.map-note {
+    text-align: center;
+    margin-top: 10px;
+    color: #666;
+}
+
+.direction-list {
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+.direction-list li {
+    padding: 8px 0;
+}
+
+
+/* === FAQ SECTION === */
+
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.faq-item {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #2c5f2d;
+}
+
+.faq-item h3 {
+    color: #2c5f2d;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+
+/* === INFO BOX === */
+
+.info-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+
+/* === CTA SECTIONS === */
+
+.quick-contact,
+.cta-section,
+.cta-banner {
+    background: linear-gradient(135deg, #2c5f2d 0%, #97bc62 100%);
+    padding: 50px 30px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+.quick-contact h2,
+.cta-section h2,
+.cta-banner h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.quick-contact p,
+.cta-banner p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.contact-buttons,
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cta-box {
+    background-color: white;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.cta-box h2 {
+    color: #2c5f2d;
+}
+
+
+/* === FOOTER === */
+
+footer {
+    background-color: #1f4520;
+    color: white;
+    padding: 40px 0 20px;
+    margin-top: 60px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-info h3,
+.footer-contact h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.footer-info p,
+.footer-contact p {
+    line-height: 1.8;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+
+/* === RESPONSIVE DESIGN === */
+
+@media screen and (max-width: 768px) {
+    /* Header */
+    header .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    /* Hero */
+    .hero-content h2 {
+        font-size: 32px;
+    }
+    .hero-content p {
+        font-size: 16px;
+    }
+    /* Two Column Layout */
+    .two-column-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    /* Room Grid */
+    .room-grid {
+        grid-template-columns: 1fr;
+    }
+    /* Facilities Grid */
+    .facilities-grid {
+        grid-template-columns: 1fr;
+    }
+    /* Contact Buttons */
+    .contact-buttons,
+    .cta-buttons {
+        flex-direction: column;
+    }
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    /* Tables */
+    .info-table {
+        font-size: 12px;
+    }
+    .info-table th,
+    .info-table td {
+        padding: 10px 5px;
+    }
+    /* Sections */
+    section h2 {
+        font-size: 26px;
+    }
+    .page-header h1 {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    /* Container */
+    .container {
+        padding: 0 15px;
+    }
+    /* Logo */
+    .logo h1 {
+        font-size: 22px;
+    }
+    /* Hero Banner */
+    .hero-banner {
+        min-height: 400px;
+    }
+    .hero-content h2 {
+        font-size: 26px;
+    }
+    /* Buttons */
+    .btn-primary,
+    .btn-secondary {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    /* Form Container */
+    .form-container {
+        padding: 20px;
+    }
+    /* CTA Box */
+    .cta-box {
+        padding: 30px 20px;
+    }
+}

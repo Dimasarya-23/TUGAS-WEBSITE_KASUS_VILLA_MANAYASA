@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Villa Manayasa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Villa Manayasa</h1>
+                <p class="tagline">Your Peaceful Paradise in Lovina</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Hubungi Kami</h1>
+            <p>Kami siap membantu Anda merencanakan liburan yang sempurna</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Contact Info Section -->
+        <section class="contact-info-section">
+            <h2>Informasi Kontak</h2>
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <h3>WhatsApp</h3>
+                    <p>081213751532</p>
+                    <a href="https://wa.me/6281213751532" target="_blank" class="btn-small">Chat Sekarang</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>villamanayasa@gmail.com</p>
+                    <a href="mailto:villamanayasa@gmail.com" class="btn-small">Kirim Email</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🌐</div>
+                    <h3>Booking Online</h3>
+                    <p>booking.com/villamanayasa</p>
+                    <a href="https://booking.com/villamanayasa" target="_blank" class="btn-small">Kunjungi Website</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form & Map Section -->
+        <section class="contact-form-section">
+            <div class="two-column-layout">
+                <!-- Contact Form -->
+                <div class="form-container">
+                    <h2>Kirim Pesan Kepada Kami</h2>
+                    <p>Isi formulir di bawah ini untuk pertanyaan, reservasi, atau informasi lebih lanjut tentang Villa Manayasa.</p>
+
+                    <form id="contactForm" class="contact-form" action="#" method="post">
+                        <div class="form-group">
+                            <label for="nama">Nama Lengkap <span class="required">*</span></label>
+                            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telepon">Nomor Telepon</label>
+                            <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkin">Tanggal Check-in</label>
+                            <input type="date" id="checkin" name="checkin">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkout">Tanggal Check-out</label>
+                            <input type="date" id="checkout" name="checkout">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tamu">Jumlah Tamu</label>
+                            <select id="tamu" name="tamu">
+                                <option value="">Pilih jumlah tamu</option>
+                                <option value="1">1 Orang</option>
+                                <option value="2">2 Orang</option>
+                                <option value="3">3 Orang</option>
+                                <option value="4">4 Orang</option>
+                                <option value="5">5+ Orang</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tipeKamar">Tipe Kamar</label>
+                            <select id="tipeKamar" name="tipeKamar">
+                                <option value="">Pilih tipe kamar</option>
+                                <option value="twin">Twin Bed Room</option>
+                                <option value="double">Double Bed Room</option>
+                                <option value="family">Double Bed Family Room (dengan balkon)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pesan">Pesan / Pertanyaan <span class="required">*</span></label>
+                            <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan pesan atau pertanyaan Anda di sini..." required></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Saya ingin menerima informasi promo dan update dari Villa Manayasa</label>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-full">Kirim Pesan</button>
+                    </form>
+                </div>
+
+                <!-- Location Map & Address -->
+                <div class="map-container">
+                    <h2>Lokasi Kami</h2>
+                    <div class="address-box">
+                        <h3>Villa Manayasa</h3>
+                        <p><strong>Alamat:</strong><br> Jl. Arteriwico Gg. Tekukur<br> Desa Kalibukbuk<br> Kecamatan Buleleng<br> Kabupaten Buleleng, Bali<br> Indonesia
+                        </p>
+
+                        <p><strong>Jam Operasional:</strong><br> Check-in: 14.00 WITA<br> Check-out: 12.00 WITA<br> Receptionist: 24 Jam</p>
+                    </div>
+
+                    <!-- Google Maps Embed -->
+                    <div class="map-embed">
+                        <img src="assets/map-location.png" alt="Peta Lokasi Villa Manayasa">
+                        <p class="map-note">
+                            <small>📍 Lokasi Villa Manayasa di Lovina, Buleleng, Bali</small>
+                        </p>
+                    </div>
+
+                    <!-- Direction Info -->
+                    <div class="direction-box">
+                        <h3>Cara Menuju Villa</h3>
+                        <ul class="direction-list">
+                            <li><strong>Dari Bandara Ngurah Rai:</strong> Sekitar 2 jam perjalanan melalui Bedugul</li>
+                            <li><strong>Dari Ubud:</strong> Sekitar 1.5 jam perjalanan</li>
+                            <li><strong>Dari Denpasar:</strong> Sekitar 2.5 jam perjalanan</li>
+                            <li><strong>Dari Singaraja:</strong> Sekitar 15 menit perjalanan</li>
+                        </ul>
+                        <p><em>Kami menyediakan layanan airport transfer dengan biaya tambahan. Hubungi kami untuk informasi lebih lanjut.</em></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <h2>Pertanyaan yang Sering Diajukan (FAQ)</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Apakah tersedia breakfast?</h3>
+                    <p>Villa Manayasa menyediakan dapur bersama yang dapat digunakan untuk memasak. Untuk breakfast, dapat dipesan dengan biaya tambahan atau Anda dapat memasak sendiri.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Apakah boleh membawa anak-anak?</h3>
+                    <p>Ya, sangat diperbolehkan! Kami memiliki Family Room yang cocok untuk keluarga dengan anak-anak. Kolam renang juga aman untuk anak-anak dengan pengawasan orang tua.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Apakah tersedia parkir?</h3>
+                    <p>Ya, kami menyediakan area parkir yang luas dan aman untuk motor secara gratis.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Berapa lama minimum booking?</h3>
+                    <p>Minimum booking adalah 1 malam. Untuk peak season atau long weekend, mungkin ada minimum stay yang lebih panjang.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Apakah bisa cancel booking?</h3>
+                    <p>Kebijakan pembatalan tergantung pada platform booking yang Anda gunakan. Silakan hubungi kami untuk informasi lebih detail.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Fasilitas apa saja yang gratis?</h3>
+                    <p>WiFi, kolam renang, dapur bersama, parkir, dan cleaning service harian sudah termasuk dalam harga kamar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-banner">
+            <h2>Siap Untuk Booking?</h2>
+            <p>Jangan ragu untuk menghubungi kami kapan saja. Tim kami siap membantu Anda!</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/6281213751532" class="btn-primary" target="_blank">WhatsApp Kami</a>
+                <a href="https://booking.com/villamanayasa" class="btn-secondary" target="_blank">Book via Booking.com</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Villa Manayasa</h3>
+                    <p>Jl. Arteriwico Gg. Tekukur<br> Desa Kalibukbuk, Kec. Buleleng<br> Kabupaten Buleleng, Bali</p>
+                </div>
+                <div class="footer-contact">
+                    <h3>Kontak</h3>
+                    <p>WhatsApp: 081213751532<br> Email: villamanayasa@gmail.com<br> Website: booking.com/villamanayasa</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Villa Manayasa. All Rights Reserved. | Designed for Teknologi Web Project</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
