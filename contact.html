@@ -1,213 +1,151 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Villa Manayasa</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Contact Us - Villa Manayasa: Get in Touch</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/png" href="assets/villa-logo.png">
 </head>
 
 <body>
-    <!-- Header & Navigation -->
     <header>
-        <div class="container">
-            <div class="logo">
-                <h1>Villa Manayasa</h1>
-                <p class="tagline">Your Peaceful Paradise in Lovina</p>
+        <div class="container header-content-wrapper">
+            <div class="logo-group">
+                <img src="assets/villa-logo.png" alt="Villa Manayasa Logo" class="header-logo">
+                <div class="brand-text">
+                    <h1 class="text-en">Villa Manayasa</h1>
+                    <p class="tagline text-en">Your Tranquil Escape in Lovina, Bali</p>
+
+                    <h1 class="text-id hidden">Villa Manayasa</h1>
+                    <p class="tagline text-id hidden">Surga Damai Anda di Lovina, Bali</p>
+                </div>
             </div>
             <nav>
                 <ul class="nav-menu">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="index.html"><span class="text-en">Home</span><span class="text-id hidden">Beranda</span></a></li>
+                    <li><a href="about.html"><span class="text-en">About</span><span class="text-id hidden">Tentang</span></a></li>
+                    <li><a href="contact.html" class="active"><span class="text-en">Contact</span><span class="text-id hidden">Kontak</span></a></li>
                 </ul>
+                <div class="language-switcher">
+                    <a href="#" class="lang-en active-lang">EN</a> |
+                    <a href="#" class="lang-id">ID</a>
+                </div>
             </nav>
         </div>
     </header>
 
-    <!-- Page Header -->
-    <section class="page-header">
-        <div class="container">
-            <h1>Hubungi Kami</h1>
-            <p>Kami siap membantu Anda merencanakan liburan yang sempurna</p>
-        </div>
-    </section>
+    <main>
+        <section class="contact-hero-section container section">
+            <h1 style="text-align: center;">
+                <span class="text-en">We're Here to Help</span>
+                <span class="text-id hidden">Kami Siap Membantu</span>
+            </h1>
+            <p style="text-align: center; max-width: 600px; margin: 0 auto 50px;">
+                <span class="text-en">Whether you have questions about your booking, local tours, or need special arrangements, feel free to reach out!</span>
+                <span class="text-id hidden">Apakah Anda memiliki pertanyaan tentang pemesanan, tur lokal, atau membutuhkan pengaturan khusus, jangan ragu untuk menghubungi kami!</span>
+            </p>
 
-    <!-- Main Content -->
-    <main class="container">
-        <!-- Contact Info Section -->
-        <section class="contact-info-section">
-            <h2>Informasi Kontak</h2>
-            <div class="contact-cards">
+            <div class="contact-grid">
                 <div class="contact-card">
-                    <div class="contact-icon">📱</div>
-                    <h3>WhatsApp</h3>
-                    <p>081213751532</p>
-                    <a href="https://wa.me/6281213751532" target="_blank" class="btn-small">Chat Sekarang</a>
+                    <img src="assets/icon-whatsapp.png" alt="WhatsApp Icon" class="contact-icon">
+                    <h3 class="text-en">WhatsApp Us</h3>
+                    <h3 class="text-id hidden">Hubungi Kami via WhatsApp</h3>
+                    <p>+62 812 1375 1532</p>
+                    <a href="https://wa.me/6281213751532" target="_blank" class="btn-primary">
+                        <span class="text-en">Start Chat</span>
+                        <span class="text-id hidden">Mulai Chat</span>
+                    </a>
                 </div>
+
                 <div class="contact-card">
-                    <div class="contact-icon">📧</div>
-                    <h3>Email</h3>
+                    <img src="assets/icon-email.png" alt="Email Icon" class="contact-icon">
+                    <h3 class="text-en">Send Us an Email</h3>
+                    <h3 class="text-id hidden">Kirim Email kepada Kami</h3>
                     <p>villamanayasa@gmail.com</p>
-                    <a href="mailto:villamanayasa@gmail.com" class="btn-small">Kirim Email</a>
+                    <a href="mailto:villamanayasa@gmail.com" class="btn-primary">
+                        <span class="text-en">Compose Email</span>
+                        <span class="text-id hidden">Tulis Email</span>
+                    </a>
                 </div>
+
                 <div class="contact-card">
-                    <div class="contact-icon">🌐</div>
-                    <h3>Booking Online</h3>
-                    <p>booking.com/villamanayasa</p>
-                    <a href="https://booking.com/villamanayasa" target="_blank" class="btn-small">Kunjungi Website</a>
+                    <img src="assets/icon-map.png" alt="Map Icon" class="contact-icon">
+                    <h3 class="text-en">Find Us</h3>
+                    <h3 class="text-id hidden">Temukan Kami</h3>
+                    <p>Jl. Arteriwico Gg. Tekukur, Kalibukbuk, Lovina</p>
+                    <a href="https://maps.google.com/?cid=15810987548643222649&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ" target="_blank" class="btn-primary">
+                        <span class="text-en">Get Directions</span>
+                        <span class="text-id hidden">Dapatkan Petunjuk Arah</span>
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Form & Map Section -->
-        <section class="contact-form-section">
-            <div class="two-column-layout">
-                <!-- Contact Form -->
-                <div class="form-container">
-                    <h2>Kirim Pesan Kepada Kami</h2>
-                    <p>Isi formulir di bawah ini untuk pertanyaan, reservasi, atau informasi lebih lanjut tentang Villa Manayasa.</p>
+        <section class="map-section container section">
+            <h2>
+                <span class="text-en">Our Location</span>
+                <span class="text-id hidden">Lokasi Kami</span>
+            </h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3948.4323219808625!2d115.04033697415442!3d-8.15843089182315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd98018260126ff%3A0x867ef5e2277d7f95!2sVilla%20Manayasa%20Lovina!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
 
-                    <form id="contactForm" class="contact-form" action="#" method="post">
-                        <div class="form-group">
-                            <label for="nama">Nama Lengkap <span class="required">*</span></label>
-                            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
-                        </div>
+        <section class="faq-section container section">
+            <h2 style="text-align: center;">
+                <span class="text-en">Frequently Asked Questions (FAQ)</span>
+                <span class="text-id hidden">Pertanyaan yang Sering Diajukan (FAQ)</span>
+            </h2>
+            <div class="faq-list">
 
-                        <div class="form-group">
-                            <label for="email">Email <span class="required">*</span></label>
-                            <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="telepon">Nomor Telepon</label>
-                            <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="checkin">Tanggal Check-in</label>
-                            <input type="date" id="checkin" name="checkin">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="checkout">Tanggal Check-out</label>
-                            <input type="date" id="checkout" name="checkout">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="tamu">Jumlah Tamu</label>
-                            <select id="tamu" name="tamu">
-                                <option value="">Pilih jumlah tamu</option>
-                                <option value="1">1 Orang</option>
-                                <option value="2">2 Orang</option>
-                                <option value="3">3 Orang</option>
-                                <option value="4">4 Orang</option>
-                                <option value="5">5+ Orang</option>
-                            </select>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="tipeKamar">Tipe Kamar</label>
-                            <select id="tipeKamar" name="tipeKamar">
-                                <option value="">Pilih tipe kamar</option>
-                                <option value="twin">Twin Bed Room</option>
-                                <option value="double">Double Bed Room</option>
-                                <option value="family">Double Bed Family Room (dengan balkon)</option>
-                            </select>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="pesan">Pesan / Pertanyaan <span class="required">*</span></label>
-                            <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan pesan atau pertanyaan Anda di sini..." required></textarea>
-                        </div>
-
-                        <div class="form-group checkbox-group">
-                            <input type="checkbox" id="newsletter" name="newsletter">
-                            <label for="newsletter">Saya ingin menerima informasi promo dan update dari Villa Manayasa</label>
-                        </div>
-
-                        <button type="submit" class="btn-primary btn-full">Kirim Pesan</button>
-                    </form>
+                <div class="faq-item">
+                    <h3 onclick="toggleFaq(this)" class="text-en">Is breakfast included in the room rate?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-en">Yes, a complimentary daily breakfast is included for all guests, served by the pool or in your room upon request.</p>
+                    <h3 onclick="toggleFaq(this)" class="text-id hidden">Apakah sarapan termasuk dalam harga kamar?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-id hidden">Ya, sarapan harian gratis termasuk untuk semua tamu, disajikan di tepi kolam renang atau di kamar Anda berdasarkan permintaan.</p>
                 </div>
 
-                <!-- Location Map & Address -->
-                <div class="map-container">
-                    <h2>Lokasi Kami</h2>
-                    <div class="address-box">
-                        <h3>Villa Manayasa</h3>
-                        <p><strong>Alamat:</strong><br> Jl. Arteriwico Gg. Tekukur<br> Desa Kalibukbuk<br> Kecamatan Buleleng<br> Kabupaten Buleleng, Bali<br> Indonesia
-                        </p>
-
-                        <p><strong>Jam Operasional:</strong><br> Check-in: 14.00 WITA<br> Check-out: 12.00 WITA<br> Receptionist: 24 Jam</p>
-                    </div>
-
-                    <!-- Google Maps Embed -->
-                    <div class="map-embed">
-                        <img src="assets/map-location.png" alt="Peta Lokasi Villa Manayasa">
-                        <p class="map-note">
-                            <small>📍 Lokasi Villa Manayasa di Lovina, Buleleng, Bali</small>
-                        </p>
-                    </div>
-
-                    <!-- Direction Info -->
-                    <div class="direction-box">
-                        <h3>Cara Menuju Villa</h3>
-                        <ul class="direction-list">
-                            <li><strong>Dari Bandara Ngurah Rai:</strong> Sekitar 2 jam perjalanan melalui Bedugul</li>
-                            <li><strong>Dari Ubud:</strong> Sekitar 1.5 jam perjalanan</li>
-                            <li><strong>Dari Denpasar:</strong> Sekitar 2.5 jam perjalanan</li>
-                            <li><strong>Dari Singaraja:</strong> Sekitar 15 menit perjalanan</li>
-                        </ul>
-                        <p><em>Kami menyediakan layanan airport transfer dengan biaya tambahan. Hubungi kami untuk informasi lebih lanjut.</em></p>
-                    </div>
+                <div class="faq-item">
+                    <h3 onclick="toggleFaq(this)" class="text-en">Do you organize dolphin watching tours?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-en">Yes, we work closely with local boat owners and can arrange the famous early morning dolphin watching tour directly from the villa.</p>
+                    <h3 onclick="toggleFaq(this)" class="text-id hidden">Apakah Anda mengatur tur melihat lumba-lumba?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-id hidden">Ya, kami bekerja sama erat dengan pemilik perahu lokal dan dapat mengatur tur melihat lumba-lumba pagi hari yang terkenal langsung dari vila.</p>
                 </div>
+
+                <div class="faq-item">
+                    <h3 onclick="toggleFaq(this)" class="text-en">How far is Villa Manayasa from Lovina Beach?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-en">We are approximately a 5-minute drive or a comfortable 15-minute walk from the main Lovina Beach area.</p>
+                    <h3 onclick="toggleFaq(this)" class="text-id hidden">Seberapa jauh Villa Manayasa dari Pantai Lovina?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-id hidden">Kami berjarak sekitar 5 menit berkendara atau 15 menit berjalan kaki yang nyaman dari area utama Pantai Lovina.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 onclick="toggleFaq(this)" class="text-en">Is there parking available for guests?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-en">Yes, we provide free and secure parking space for **motorbikes**.</p>
+                    <h3 onclick="toggleFaq(this)" class="text-id hidden">Apakah tersedia tempat parkir untuk tamu?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-id hidden">Ya, kami menyediakan tempat parkir gratis dan aman untuk **motor**.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 onclick="toggleFaq(this)" class="text-en">Do you provide airport transfer or shuttle service?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-en">Yes, we can arrange private airport transfers and local shuttle services to nearby attractions for an additional fee.</p>
+                    <h3 onclick="toggleFaq(this)" class="text-id hidden">Apakah Anda menyediakan layanan antar-jemput bandara atau shuttle?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-id hidden">Ya, kami dapat mengatur antar-jemput bandara pribadi dan layanan shuttle lokal ke tempat-tempat wisata terdekat dengan biaya tambahan.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 onclick="toggleFaq(this)" class="text-en">What is the smoking policy?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-en">Smoking is strictly prohibited inside the rooms. Guests may smoke in designated open-air areas, such as the garden or balcony.</p>
+                    <h3 onclick="toggleFaq(this)" class="text-id hidden">Apa kebijakan merokok di vila?<span class="faq-icon">+</span></h3>
+                    <p class="faq-answer hidden text-id hidden">Merokok dilarang keras di dalam kamar. Tamu diperbolehkan merokok di area terbuka yang telah ditentukan, seperti taman atau balkon.</p>
+                </div>
+
             </div>
         </section>
 
-        <!-- FAQ Section -->
-        <section class="faq-section">
-            <h2>Pertanyaan yang Sering Diajukan (FAQ)</h2>
-            <div class="faq-grid">
-                <div class="faq-item">
-                    <h3>Apakah tersedia breakfast?</h3>
-                    <p>Villa Manayasa menyediakan dapur bersama yang dapat digunakan untuk memasak. Untuk breakfast, dapat dipesan dengan biaya tambahan atau Anda dapat memasak sendiri.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Apakah boleh membawa anak-anak?</h3>
-                    <p>Ya, sangat diperbolehkan! Kami memiliki Family Room yang cocok untuk keluarga dengan anak-anak. Kolam renang juga aman untuk anak-anak dengan pengawasan orang tua.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Apakah tersedia parkir?</h3>
-                    <p>Ya, kami menyediakan area parkir yang luas dan aman untuk motor secara gratis.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Berapa lama minimum booking?</h3>
-                    <p>Minimum booking adalah 1 malam. Untuk peak season atau long weekend, mungkin ada minimum stay yang lebih panjang.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Apakah bisa cancel booking?</h3>
-                    <p>Kebijakan pembatalan tergantung pada platform booking yang Anda gunakan. Silakan hubungi kami untuk informasi lebih detail.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Fasilitas apa saja yang gratis?</h3>
-                    <p>WiFi, kolam renang, dapur bersama, parkir, dan cleaning service harian sudah termasuk dalam harga kamar.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- CTA Section -->
-        <section class="cta-banner">
-            <h2>Siap Untuk Booking?</h2>
-            <p>Jangan ragu untuk menghubungi kami kapan saja. Tim kami siap membantu Anda!</p>
-            <div class="cta-buttons">
-                <a href="https://wa.me/6281213751532" class="btn-primary" target="_blank">WhatsApp Kami</a>
-                <a href="https://booking.com/villamanayasa" class="btn-secondary" target="_blank">Book via Booking.com</a>
-            </div>
-        </section>
     </main>
 
-    <!-- Footer -->
     <footer>
         <div class="container">
             <div class="footer-content">
@@ -216,15 +154,99 @@
                     <p>Jl. Arteriwico Gg. Tekukur<br> Desa Kalibukbuk, Kec. Buleleng<br> Kabupaten Buleleng, Bali</p>
                 </div>
                 <div class="footer-contact">
-                    <h3>Kontak</h3>
-                    <p>WhatsApp: 081213751532<br> Email: villamanayasa@gmail.com<br> Website: booking.com/villamanayasa</p>
+                    <h3 class="text-en">Contact Information</h3>
+                    <h3 class="text-id hidden">Informasi Kontak</h3>
+                    <p>WhatsApp: 081213751532<br> Email: villamanayasa@gmail.com</p>
+                    <p><span class="text-en">Official Booking:</span><span class="text-id hidden">Pemesanan Resmi:</span> <a href="https://booking.com/villamanayasa" target="_blank">booking.com/villamanayasa</a></p>
+                </div>
+                <div class="footer-social">
+                    <h3 class="text-en">Connect With Us</h3>
+                    <h3 class="text-id hidden">Terhubung Dengan Kami</h3>
+
+                    <div class="social-list">
+                        <p>
+                            <img src="assets/icon-instagram.png" alt="Instagram Icon" class="social-icon">
+                            <a href="https://www.instagram.com/villa_manayasa" target="_blank">villa_manayasa</a>
+                        </p>
+                        <p>
+                            <img src="assets/icon-facebook.png" alt="Facebook Icon" class="social-icon">
+                            <a href="https://www.facebook.com/VillaManayasa" target="_blank">Villa Manayasa</a>
+                        </p>
+                        <p>
+                            <img src="assets/icon-tiktok.png" alt="TikTok Icon" class="social-icon">
+                            <a href="https://www.tiktok.com/Villa_Manayasa" target="_blank">Villa_Manayasa</a>
+                        </p>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Villa Manayasa. All Rights Reserved. | Designed for Teknologi Web Project</p>
+                <p>© 2025 Villa Manayasa. All Rights Reserved. | Designed By Dimas Software</p>
             </div>
         </div>
     </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        function toggleFaq(element) {
+            // Dapatkan elemen induk faq-item
+            const faqItem = element.closest('.faq-item');
+
+            // Tentukan bahasa yang sedang aktif
+            const isActiveEn = document.querySelector('.lang-en').classList.contains('active-lang');
+            const targetAnswerClass = isActiveEn ? '.text-en.faq-answer' : '.text-id.faq-answer';
+
+            // Temukan jawaban yang sesuai dengan bahasa aktif
+            const answer = faqItem.querySelector(targetAnswerClass);
+            const icon = element.querySelector('.faq-icon');
+
+            // Logika Accordion
+            if (answer && answer.classList.contains('hidden')) {
+                // Tutup semua jawaban FAQ di item yang sama, di kedua bahasa
+                faqItem.querySelectorAll('.faq-answer').forEach(p => p.classList.add('hidden'));
+
+                // Reset semua ikon di item yang sama
+                faqItem.querySelectorAll('.faq-icon').forEach(i => i.textContent = '+');
+
+                // Buka jawaban yang dipilih di bahasa aktif
+                answer.classList.remove('hidden');
+                icon.textContent = '-';
+            } else if (answer) {
+                // Tutup jawaban yang sedang terbuka
+                answer.classList.add('hidden');
+                icon.textContent = '+';
+            }
+        }
+
+        // Script tambahan untuk menangani klik pada FAQ jika menggunakan struktur h3, p dwi-bahasa
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.faq-item h3').forEach(h3 => {
+                h3.addEventListener('click', () => {
+                    toggleFaq(h3);
+                });
+            });
+        });
+
+        // PENTING: Tambahkan atau pastikan fungsi switchLanguage ada di script.js
+        // Ini adalah logika sementara untuk toggle EN/ID, jika belum ada di script.js
+        document.querySelectorAll('.language-switcher a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const lang = this.textContent.toLowerCase();
+                if (lang === 'en') {
+                    document.querySelector('.lang-en').classList.add('active-lang');
+                    document.querySelector('.lang-id').classList.remove('active-lang');
+                    document.querySelectorAll('.text-en').forEach(el => el.classList.remove('hidden'));
+                    document.querySelectorAll('.text-id').forEach(el => el.classList.add('hidden'));
+                } else {
+                    document.querySelector('.lang-id').classList.add('active-lang');
+                    document.querySelector('.lang-en').classList.remove('active-lang');
+                    document.querySelectorAll('.text-id').forEach(el => el.classList.remove('hidden'));
+                    document.querySelectorAll('.text-en').forEach(el => el.classList.add('hidden'));
+                }
+            });
+        });
+    </script>
 </body>
 
 </html>

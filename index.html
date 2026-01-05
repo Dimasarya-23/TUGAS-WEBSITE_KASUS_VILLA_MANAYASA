@@ -1,155 +1,290 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Villa Manayasa - Lovina Bali</title>
+    <title>Villa Manayasa | Exclusive Boutique Retreat Lovina, Bali</title>
     <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
-    <!-- Header & Navigation -->
     <header>
-        <div class="container">
-            <div class="logo">
-                <h1>Villa Manayasa</h1>
-                <p class="tagline">Your Peaceful Paradise in Lovina</p>
+        <div class="container header-content-wrapper">
+            <div class="logo-group">
+                <img src="assets/villa-logo.png" alt="Villa Manayasa Logo" class="header-logo">
+                <div class="brand-text">
+                    <h1 class="text-en">Villa Manayasa</h1>
+                    <p class="tagline text-en">Your Tranquil Escape in Lovina, Bali</p>
+
+                    <h1 class="text-id hidden">Villa Manayasa</h1>
+                    <p class="tagline text-id hidden">Surga Damai Anda di Lovina, Bali</p>
+                </div>
             </div>
             <nav>
                 <ul class="nav-menu">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="index.html" class="active"><span class="text-en">Home</span><span class="text-id hidden">Beranda</span></a></li>
+                    <li><a href="about.html"><span class="text-en">About</span><span class="text-id hidden">Tentang</span></a></li>
+                    <li><a href="contact.html"><span class="text-en">Contact</span><span class="text-id hidden">Kontak</span></a></li>
                 </ul>
+                <div class="language-switcher">
+                    <a href="#" class="lang-en active-lang">EN</a> |
+                    <a href="#" class="lang-id">ID</a>
+                </div>
             </nav>
         </div>
     </header>
 
-    <!-- Hero Banner -->
-    <section class="hero-banner">
-        <div class="hero-content">
-            <h2>Selamat Datang di Villa Manayasa</h2>
-            <p style="text-align: center;">Nikmati ketenangan dan keindahan alam Lovina dengan pemandangan bambu eksotis</p>
-            <a href="contact.html" class="btn-primary">Book Now</a>
+    <section class="hero-index">
+        <div id="hero-slider" class="hero-slider-bg">
+        </div>
+        <div class="container hero-content">
+            <h1 class="text-en">Find Your Tranquil Moment in Lovina</h1>
+            <h1 class="text-id hidden">Temukan Ketenangan Anda di Lovina</h1>
+
+            <p class="tagline-hero">
+                <span class="text-en">A sanctuary of serenity. Our exclusive boutique villa, perfectly nestled in nature, with the magic of Lovina's dolphins just minutes away.</span>
+                <span class="text-id hidden">Suaka kemewahan dan ketenangan. Villa boutique kami yang eksklusif, tersembunyi di pelukan alam, dengan keajaiban lumba-lumba Lovina yang berjarak sekejap.</span>
+            </p>
+
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn-primary">
+                    <span class="text-en">Book Your Stay</span>
+                    <span class="text-id hidden">Pesan Sekarang</span>
+                </a>
+                <a href="about.html" class="btn-secondary">
+                    <span class="text-en">Explore Villa</span>
+                    <span class="text-id hidden">Jelajahi Vila</span>
+                </a>
+            </div>
         </div>
     </section>
 
-    <!-- Main Content -->
-    <main class="container">
-        <!-- Welcome Section -->
-        <section class="welcome-section">
-            <h2>Temukan Ketenangan di Lovina</h2>
-            <p>Villa Manayasa adalah properti villa eksklusif yang berlokasi di kawasan strategis Lovina, Buleleng, Bali. Dengan pemandangan bambu yang eksotis dan fasilitas lengkap, kami menawarkan pengalaman menginap yang tak terlupakan untuk liburan Anda.</p>
+    <main>
+
+        <section class="features-section container">
+            <h2 style="text-align: center;">
+                <span class="text-en">Our Key Features & Amenities</span>
+                <span class="text-id hidden">Fitur & Fasilitas Utama Kami</span>
+            </h2>
+            <p style="text-align: center; margin-bottom: 30px;" class="text-en">Everything you need for a comfortable and relaxing vacation.</p>
+            <p style="text-align: center; margin-bottom: 30px;" class="text-id hidden">Semua yang Anda butuhkan untuk liburan yang nyaman dan menenangkan.</p>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <img src="assets/icon-pool.png" alt="Infinity Pool Icon" class="feature-icon">
+                    <h3 class="text-en">Infinity Pool</h3>
+                    <h3 class="text-id hidden">Kolam Renang Infinity</h3>
+                    <p class="text-en">Relax and unwind with stunning views of the surrounding bamboe tree.</p>
+                    <p class="text-id hidden">Bersantailah dan rileks sambil menikmati pemandangan pohon bambu yang menakjubkan di sekitarnya.</p>
+                </div>
+
+                <div class="feature-item">
+                    <img src="assets/icon-kitchen.png" alt="Communal Kitchen Icon" class="feature-icon">
+                    <h3 class="text-en">Communal Kitchen</h3>
+                    <h3 class="text-id hidden">Dapur Bersama</h3>
+                    <p class="text-en">Fully-equipped kitchen available for all guests to prepare their meals.</p>
+                    <p class="text-id hidden">Dapur lengkap tersedia untuk semua tamu menyiapkan makanan mereka.</p>
+                </div>
+
+                <div class="feature-item">
+                    <img src="assets/icon-wifi.png" alt="High-Speed WiFi Icon" class="feature-icon">
+                    <h3 class="text-en">High-Speed WiFi</h3>
+                    <h3 class="text-id hidden">WiFi Kecepatan Tinggi</h3>
+                    <p class="text-en">Stay connected with our free and fast Wi-Fi access throughout the villa.</p>
+                    <p class="text-id hidden">Tetap terhubung dengan akses Wi-Fi gratis dan cepat di seluruh area vila.</p>
+                </div>
+
+                <div class="feature-item">
+                    <img src="assets/icon-dolphin.png" alt="Dolphin Icon" class="feature-icon">
+                    <h3 class="text-en">Dolphin Watching Tours</h3>
+                    <h3 class="text-id hidden">Tur Melihat Lumba-Lumba</h3>
+                    <p class="text-en">We can organize early morning tours to see the famous Lovina dolphins.</p>
+                    <p class="text-id hidden">Kami dapat mengatur tur pagi hari untuk melihat lumba-lumba Lovina yang terkenal.</p>
+                </div>
+
+                <div class="feature-item">
+                    <img src="assets/icon-transport.png" alt="Transport Icon" class="feature-icon">
+                    <h3 class="text-en">Transport & Shuttle</h3>
+                    <h3 class="text-id hidden">Transportasi & Antar-Jemput</h3>
+                    <p class="text-en">Arrange airport transfers or local transport with our trusted drivers.</p>
+                    <p class="text-id hidden">Atur antar-jemput bandara atau transportasi lokal dengan pengemudi terpercaya kami.</p>
+                </div>
+
+                <div class="feature-item">
+                    <img src="assets/icon-tour.png" alt="Lovina Tour Icon" class="feature-icon">
+                    <h3 class="text-en">Local Lovina Tours</h3>
+                    <h3 class="text-id hidden">Tur Lokal Lovina</h3>
+                    <p class="text-en">Explore waterfalls, temples, and hot springs near North Bali with our guidance.</p>
+                    <p class="text-id hidden">Jelajahi air terjun, pura, dan air panas di dekat Bali Utara dengan panduan kami.</p>
+                </div>
+            </div>
         </section>
 
-        <!-- Room Highlights -->
-        <section class="room-highlights">
-            <h2>Pilihan Kamar Kami</h2>
-            <div class="room-grid">
-                <div class="room-card">
-                    <div class="room-image">
-                        <img src="assets/twin-bed.jpg" alt="Twin Bed Room">
+        <section class="our-rooms-section container">
+            <h2 style="text-align: center;">
+                <span class="text-en">Our Comfortable Rooms</span>
+                <span class="text-id hidden">Kamar Nyaman Kami</span>
+            </h2>
+            <p style="text-align: center; margin-bottom: 30px;" class="text-en">Choose the perfect room for your needs, from a cozy Twin Bed to a spacious Family Room with a balcony.</p>
+            <p style="text-align: center; margin-bottom: 30px;" class="text-id hidden">Pilih kamar yang sempurna untuk kebutuhan Anda, mulai dari Twin Bed yang nyaman hingga Family Room yang luas dengan balkon.</p>
+
+            <div class="room-category-wrapper">
+                <div class="room-header">
+                    <h3 class="text-en">Room 1 (Twin Bed)</h3>
+                    <p class="text-en">Perfect for friends or solo travelers. Features two single beds, AC, and a private bathroom (Room 1).</p>
+                    <h3 class="text-id hidden">Kamar 1 (Twin Bed)</h3>
+                    <p class="text-id hidden">Sempurna untuk teman atau pelancong solo. Dilengkapi dua tempat tidur single, AC, dan kamar mandi pribadi (Kamar 1).</p>
+                </div>
+
+                <div class="slider-container" id="slider-room1">
+                    <div class="slider" id="room1-slider-inner">
+                        <div class="slide room-slide"><img src="assets/room1-1.jpg" alt="Room 1 Image 1" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room1-2.jpg" alt="Room 1 Image 2" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room1-3.jpg" alt="Room 1 Image 3" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room1-4.jpg" alt="Room 1 Image 4" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room1-5.jpg" alt="Room 1 Image 5" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room1-6.jpg" alt="Room 1 Image 6" class="slide-image-full"></div>
                     </div>
-                    <h3>Twin Bed Room</h3>
-                    <p>Kamar nyaman dengan 2 tempat tidur single, cocok untuk teman atau keluarga</p>
-                    <ul class="room-features">
-                        <li>2 Single Beds</li>
-                        <li>AC & WiFi</li>
-                        <li>Bathroom</li>
-                    </ul>
+                    <button class="prev-slide" onclick="moveRoomSlide(-1, 'room1')">❮</button>
+                    <button class="next-slide" onclick="moveRoomSlide(1, 'room1')">❯</button>
+                    <div class="slider-dots" id="dots-room1"></div>
+                </div>
+            </div>
+
+            <div class="room-category-wrapper" style="margin-top: 50px;">
+                <div class="room-header">
+                    <h3 class="text-en">Room 2 (Double Bed)</h3>
+                    <p class="text-en">A cozy retreat for couples. Features one queen-sized bed, AC, and a private bathroom (Room 2).</p>
+                    <h3 class="text-id hidden">Kamar 2 (Double Bed)</h3>
+                    <p class="text-id hidden">Tempat peristirahatan yang nyaman untuk pasangan. Dilengkapi satu tempat tidur queen, AC, dan kamar mandi pribadi (Kamar 2).</p>
                 </div>
 
-                <div class="room-card">
-                    <div class="room-image">
-                        <img src="assets/double-bed.jpg" alt="Double Bed Room">
+                <div class="slider-container" id="slider-room2">
+                    <div class="slider" id="room2-slider-inner">
+                        <div class="slide room-slide"><img src="assets/room2-1.jpg" alt="Room 2 Image 1" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room2-2.jpg" alt="Room 2 Image 2" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room2-3.jpg" alt="Room 2 Image 3" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room2-4.jpg" alt="Room 2 Image 4" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room2-5.jpg" alt="Room 2 Image 5" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room2-6.jpg" alt="Room 2 Image 6" class="slide-image-full"></div>
                     </div>
-                    <h3>Double Bed Room</h3>
-                    <p>Kamar romantis dengan tempat tidur double yang luas dan nyaman</p>
-                    <ul class="room-features">
-                        <li>1 Double Bed</li>
-                        <li>AC & WiFi</li>
-                        <li>Private Bathroom</li>
-                    </ul>
+                    <button class="prev-slide" onclick="moveRoomSlide(-1, 'room2')">❮</button>
+                    <button class="next-slide" onclick="moveRoomSlide(1, 'room2')">❯</button>
+                    <div class="slider-dots" id="dots-room2"></div>
+                </div>
+            </div>
+
+            <div class="room-category-wrapper" style="margin-top: 50px;">
+                <div class="room-header">
+                    <h3 class="text-en">Room 3 (Double Bed)</h3>
+                    <p class="text-en">A cozy retreat for couples. Features one queen-sized bed, AC, and a private bathroom (Room 3).</p>
+                    <h3 class="text-id hidden">Kamar 3 (Double Bed)</h3>
+                    <p class="text-id hidden">Tempat peristirahatan yang nyaman untuk pasangan. Dilengkapi satu tempat tidur queen, AC, dan kamar mandi pribadi (Kamar 3).</p>
                 </div>
 
-                <div class="room-card featured">
-                    <div class="room-image">
-                        <img src="assets/family-room.jpg" alt="Family Room with Balcony">
+                <div class="slider-container" id="slider-room3">
+                    <div class="slider" id="room3-slider-inner">
+                        <div class="slide room-slide"><img src="assets/room3-1.jpg" alt="Room 3 Image 1" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room3-2.jpg" alt="Room 3 Image 2" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room3-3.jpg" alt="Room 3 Image 3" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room3-4.jpg" alt="Room 3 Image 4" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room3-5.jpg" alt="Room 3 Image 5" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room3-6.jpg" alt="Room 3 Image 6" class="slide-image-full"></div>
                     </div>
-                    <h3>Double Bed Family Room</h3>
-                    <p>Kamar keluarga spesial dengan balkon pribadi untuk menikmati pemandangan</p>
-                    <ul class="room-features">
-                        <li>1 Double Bed</li>
-                        <li>Private Balcony</li>
-                        <li>AC & WiFi</li>
-                        <li>Family Bathroom</li>
-                    </ul>
-                    <span class="badge">Popular</span>
+                    <button class="prev-slide" onclick="moveRoomSlide(-1, 'room3')">❮</button>
+                    <button class="next-slide" onclick="moveRoomSlide(1, 'room3')">❯</button>
+                    <div class="slider-dots" id="dots-room3"></div>
+                </div>
+            </div>
+
+            <div class="room-category-wrapper" style="margin-top: 50px;">
+                <div class="room-header">
+                    <h3 class="text-en">Room 4 (Double Bed with Balcony)</h3>
+                    <p class="text-en">Spacious room with a private balcony overlooking the bamboe tree, perfect for extended stays (Room 4).</p>
+                    <h3 class="text-id hidden">Kamar 4 (Double Bed dengan Balkon)</h3>
+                    <p class="text-id hidden">Kamar luas dengan balkon pribadi menghadap pohon bambu, sempurna untuk masa menginap yang lama (Kamar).</p>
+                </div>
+
+                <div class="slider-container" id="slider-room4">
+                    <div class="slider" id="room4-slider-inner">
+                        <div class="slide room-slide"><img src="assets/room4-1.jpg" alt="Room 4 Image 1" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room4-2.jpg" alt="Room 4 Image 2" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room4-3.jpg" alt="Room 4 Image 3" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room4-4.jpg" alt="Room 4 Image 4" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room4-5.jpg" alt="Room 4 Image 5" class="slide-image-full"></div>
+                        <div class="slide room-slide"><img src="assets/room4-6.jpg" alt="Room 4 Image 6" class="slide-image-full"></div>
+                    </div>
+                    <button class="prev-slide" onclick="moveRoomSlide(-1, 'room4')">❮</button>
+                    <button class="next-slide" onclick="moveRoomSlide(1, 'room4')">❯</button>
+                    <div class="slider-dots" id="dots-room4"></div>
+                </div>
+            </div>
+
+
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="contact.html" class="btn-primary">
+                    <span class="text-en">Check Availability</span>
+                    <span class="text-id hidden">Cek Ketersediaan</span>
+                </a>
+            </div>
+
+        </section>
+
+        <section class="testimonial-section container">
+            <h2 style="text-align: center;">
+                <span class="text-en">What Our Guests Say</span>
+                <span class="text-id hidden">Apa Kata Tamu Kami</span>
+            </h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <blockquote class="text-en">"the bedroom is lovely, nicely decorated with attention to the details. Same for the bathroom it gave me a luxury vibe compared to most of the other accommodations seen in Indonesia, open-air bathroom to feel more connected to nature
+                        and good to avoid humidity, very kind and friendly staff, many options to choose from for breakfast."</blockquote>
+                    <p class="author text-en">— Desirée., Netherland</p>
+
+                    <blockquote class="text-id hidden">"Kamar tidurnya indah, didekorasi dengan apik dan memperhatikan detail. Begitu pula dengan kamar mandinya, memberikan kesan mewah dibandingkan kebanyakan akomodasi lain di Indonesia. Kamar mandinya terbuka sehingga terasa lebih menyatu
+                        dengan alam. Dan bagus untuk menghindari kelembapan, stafnya sangat ramah dan baik, banyak pilihan sarapan."</blockquote>
+                    <p class="author text-id hidden">— Desirée., Belanda</p>
+                </div>
+                <div class="testimonial-card">
+                    <blockquote class="text-en">"The Rooms were clean. The Staff especially Dimas was very helpful and co-operative. He helped me by giving me a ride on his scooter to the nearest restaurant and get packed dinner as we checked in late in the evening. The breakfast
+                        was good."</blockquote>
+                    <p class="author text-en">— Pankaaj., Uni Emirate Arab</p>
+
+                    <blockquote class="text-id hidden">"Kamarnya bersih. Stafnya, terutama Dimas, sangat membantu dan kooperatif. Dia membantu saya dengan mengantar saya naik skuternya ke restoran terdekat dan menyiapkan makan malam karena kami check-in larut malam. Sarapannya enak."</blockquote>
+                    <p class="author text-id hidden">— Pankaaj., Uni Emirate Arab</p>
+                </div>
+                <div class="testimonial-card">
+                    <blockquote class="text-en">"The staff were so lovely and helpful. The breakfast was tasty and plentiful.. great omelette! The room was very clean, and with good aircon. I don't normally watch TV but the flat screen tv with youtube film selections was so greatly
+                        appreciated when it was raining so heavy that going out was not an option. Wifi was excellent too. All in all I enjoyed my short stay and have already booked the next."</blockquote>
+                    <p class="author text-en">— Gwyneth., Germany</p>
+
+                    <blockquote class="text-id hidden">"Stafnya sangat ramah dan membantu. Sarapannya lezat dan berlimpah. Omeletnya luar biasa! Kamarnya sangat bersih dan ber-AC. Saya biasanya tidak menonton TV, tetapi TV layar datar dengan pilihan film YouTube sangat saya hargai ketika
+                        hujan deras sehingga tidak bisa keluar rumah. Wi-Fi-nya juga sangat bagus. Secara keseluruhan, saya menikmati kunjungan singkat saya dan sudah memesan untuk kunjungan berikutnya."</blockquote>
+                    <p class="author text-id hidden">— Gwyneth., Jerman</p>
                 </div>
             </div>
         </section>
 
-        <!-- Facilities Section -->
-        <section class="facilities-section">
-            <h2>Fasilitas Villa</h2>
-            <div class="facilities-grid">
-                <div class="facility-item">
-                    <div class="facility-icon">🏊</div>
-                    <h3>Kolam Renang</h3>
-                    <p>Kolam renang outdoor untuk bersantai dan menikmati suasana tropis</p>
-                </div>
-                <div class="facility-item">
-                    <div class="facility-icon">🌿</div>
-                    <h3>Garden</h3>
-                    <p>Taman luas dengan pemandangan bambu eksotis yang menenangkan</p>
-                </div>
-                <div class="facility-item">
-                    <div class="facility-icon">🍳</div>
-                    <h3>Dapur Bersama</h3>
-                    <p>Dapur lengkap yang dapat digunakan untuk memasak makanan favorit Anda</p>
-                </div>
-                <div class="facility-item">
-                    <div class="facility-icon">🎋</div>
-                    <h3>Pemandangan Bambu</h3>
-                    <p>Nikmati keindahan alam dengan pemandangan hutan bambu yang eksotis</p>
-                </div>
+        <section class="cta-banner container">
+            <h2 class="text-en">Ready to Book Your Tranquil Stay?</h2>
+            <h2 class="text-id hidden">Siap Memesan Penginapan Tenang Anda?</h2>
+            <p class="text-en">Don't hesitate to contact us anytime. Our team is ready to assist you!</p>
+            <p class="text-id hidden">Jangan ragu untuk menghubungi kami kapan saja. Tim kami siap membantu Anda!</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/6281213751532" class="btn-primary" target="_blank">
+                    <span class="text-en">WhatsApp Us</span>
+                    <span class="text-id hidden">WhatsApp Kami</span>
+                </a>
+                <a href="https://booking.com/villamanayasa" class="btn-secondary" target="_blank">
+                    <span class="text-en">Book via Booking.com</span>
+                    <span class="text-id hidden">Pesan via Booking.com</span>
+                </a>
             </div>
         </section>
 
-        <!-- Why Choose Us -->
-        <section class="why-choose">
-            <h2>Mengapa Memilih Villa Manayasa?</h2>
-            <div class="two-column-layout">
-                <div class="column-text">
-                    <ul class="benefits-list">
-                        <li>Lokasi strategis di Lovina, dekat dengan pantai dan tempat wisata</li>
-                        <li>4 kamar dengan pilihan tipe berbeda sesuai kebutuhan</li>
-                        <li>Fasilitas lengkap: kolam renang, garden, dan dapur bersama</li>
-                        <li>Pemandangan bambu eksotis yang menenangkan</li>
-                        <li>Suasana tenang dan privat untuk liburan berkualitas</li>
-                        <li>Harga terjangkau dengan pelayanan terbaik</li>
-                    </ul>
-                </div>
-                <div class="column-image">
-                    <img src="assets/villa-view.jpg" alt="Villa Manayasa View">
-                </div>
-            </div>
-        </section>
-
-        <!-- Quick Contact -->
-        <section class="quick-contact">
-            <h2>Hubungi Kami Sekarang</h2>
-            <p>Pesan villa impian Anda dan nikmati pengalaman menginap yang tak terlupakan</p>
-            <div class="contact-buttons">
-                <a href="https://wa.me/6281213751532" class="btn-whatsapp" target="_blank">WhatsApp</a>
-                <a href="https://booking.com/villamanayasa" class="btn-booking" target="_blank">Booking.com</a>
-                <a href="contact.html" class="btn-contact">Contact Form</a>
-            </div>
-        </section>
     </main>
 
-    <!-- Footer -->
     <footer>
         <div class="container">
             <div class="footer-content">
@@ -158,15 +293,38 @@
                     <p>Jl. Arteriwico Gg. Tekukur<br> Desa Kalibukbuk, Kec. Buleleng<br> Kabupaten Buleleng, Bali</p>
                 </div>
                 <div class="footer-contact">
-                    <h3>Kontak</h3>
-                    <p>WhatsApp: 081213751532<br> Email: villamanayasa@gmail.com<br> Website: booking.com/villamanayasa</p>
+                    <h3 class="text-en">Contact Information</h3>
+                    <h3 class="text-id hidden">Informasi Kontak</h3>
+                    <p>WhatsApp: 081213751532<br> Email: villamanayasa@gmail.com</p>
+                    <p><span class="text-en">Official Booking:</span><span class="text-id hidden">Pemesanan Resmi:</span> <a href="https://booking.com/villamanayasa" target="_blank">booking.com/villamanayasa</a></p>
+                </div>
+                <div class="footer-social">
+                    <h3 class="text-en">Connect With Us</h3>
+                    <h3 class="text-id hidden">Terhubung Dengan Kami</h3>
+
+                    <div class="social-list">
+                        <p>
+                            <img src="assets/icon-instagram.png" alt="Instagram Icon" class="social-icon">
+                            <a href="https://www.instagram.com/villa_manayasa" target="_blank">villa_manayasa</a>
+                        </p>
+                        <p>
+                            <img src="assets/icon-facebook.png" alt="Facebook Icon" class="social-icon">
+                            <a href="https://www.facebook.com/VillaManayasa" target="_blank">Villa Manayasa</a>
+                        </p>
+                        <p>
+                            <img src="assets/icon-tiktok.png" alt="TikTok Icon" class="social-icon">
+                            <a href="https://www.tiktok.com/Villa_Manayasa" target="_blank">Villa_Manayasa</a>
+                        </p>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Villa Manayasa. All Rights Reserved. | Designed for Teknologi Web Project</p>
+                <p>&copy; 2025 Villa Manayasa. All Rights Reserved. | Designed By Dimas Software</p>
             </div>
         </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 
 </html>

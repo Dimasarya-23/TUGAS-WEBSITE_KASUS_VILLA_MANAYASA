@@ -1,10 +1,33 @@
-/* ===================================
-   VILLA MANAYASA - STYLESHEET
-   Teknologi Web Project
-   =================================== */
+/* =================================================== */
 
 
-/* === RESET & BASIC STYLES === */
+/* STYLE.CSS - VILLA MANAYASA  */
+
+
+/* =================================================== */
+
+
+/* 1. VARIABEL & RESET */
+
+:root {
+    --color-primary: #004d40;
+    /* Teal Tua */
+    --color-secondary: #ffc107;
+    /* Kuning/Emas */
+    --color-accent: #26a69a;
+    /* Teal Cerah */
+    --color-white: #ffffff;
+    --color-light-gray: #f5f5f5;
+    --color-dark-gray: #333333;
+    --color-text-body: #555;
+    --font-heading: 'Georgia', serif;
+    --font-body: 'Arial', sans-serif;
+    --spacing-xs: 5px;
+    --spacing-sm: 10px;
+    --spacing-md: 20px;
+    --spacing-lg: 40px;
+    --spacing-xl: 80px;
+}
 
 * {
     margin: 0;
@@ -13,815 +36,1079 @@
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: var(--font-body);
+    color: var(--color-text-body);
     line-height: 1.6;
-    color: #333;
-    background-color: #f8f9fa;
+    background-color: var(--color-white);
 }
-
-
-/* === CONTAINER === */
 
 .container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 var(--spacing-md);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    color: var(--color-dark-gray);
+    margin-bottom: var(--spacing-md);
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: var(--spacing-lg);
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-accent);
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--color-primary);
 }
 
 
-/* === HEADER & NAVIGATION === */
+/* Utilitas */
+
+.hidden {
+    display: none !important;
+}
+
+.section {
+    padding: var(--spacing-xl) 0;
+}
+
+
+/* =================================================== */
+
+
+/* 🚨 AREA PERBAIKAN FOKUS JUDUL & PARAGRAF 🚨 */
+
+
+/* =================================================== */
+
+
+/* TARGET KHUSUS 1: JUDUL UTAMA DI HERO SECTION ("Our Story") - WAJIB RATA TENGAH & PUTIH */
+
+.hero-about h1 {
+    text-align: center !important;
+    font-style: normal !important;
+    font-size: 3em !important;
+    line-height: 1.2;
+    color: var(--color-white) !important;
+    /* PERBAIKAN KRUSIAL: Menjamin warna putih */
+}
+
+
+/* TARGET KHUSUS 2: JUDUL "Creating Tranquility in Lovina" - WAJIB RATA KIRI & GELAP */
+
+.story-section h2 {
+    text-align: left !important;
+    font-style: normal !important;
+    color: var(--color-dark-gray) !important;
+    /* PERBAIKAN WARNA JUDUL STORY */
+}
+
+
+/* TARGET KHUSUS 3: SEMUA JUDUL SECTION LAIN - WAJIB RATA TENGAH */
+
+.section h2,
+.core-values-section h2,
+.our-team-section h2,
+.our-rooms-section h2,
+.gallery-section h2 {
+    text-align: center !important;
+    font-style: normal !important;
+}
+
+
+/* TARGET KHUSUS 4: PARAGRAF CERITA, CORE VALUES, TEAM - WAJIB GELAP & JUSTIFY */
+
+.story-section p,
+.core-values-grid p,
+.team-member p {
+    color: var(--color-text-body) !important;
+    /* PERBAIKAN KRUSIAL: Memastikan paragraf GELAP */
+    text-align: justify !important;
+    /* Memastikan paragraf Story/Mission justify */
+    margin-bottom: 1em;
+}
+
+
+/* =================================================== */
+
+
+/* 🚨 END PERBAIKAN FOKUS 🚨 */
+
+
+/* =================================================== */
+
+
+/* 2. HEADER & NAVIGATION */
 
 header {
-    background: linear-gradient(135deg, #444844 0%, #0b0c0a 100%);
-    color: white;
-    padding: 20px 0;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    background-color: var(--color-white);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     position: sticky;
     top: 0;
     z-index: 1000;
 }
 
-header .container {
+.header-content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-md) 0;
+}
+
+.logo-group {
+    display: flex;
+    align-items: center;
+}
+
+.header-logo {
+    height: 40px;
+    margin-right: var(--spacing-sm);
+}
+
+.brand-text h1 {
+    font-size: 1.5em;
+    color: var(--color-primary);
+    margin: 0;
+    line-height: 1;
+}
+
+.brand-text .tagline {
+    font-size: 0.8em;
+    color: var(--color-text-body);
+    margin: 0;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.nav-menu a {
+    color: var(--color-dark-gray);
+    font-weight: bold;
+    padding: var(--spacing-sm);
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--color-primary);
+    border-bottom: 3px solid var(--color-secondary);
+}
+
+.language-switcher {
+    margin-left: var(--spacing-md);
+}
+
+.language-switcher a {
+    font-weight: bold;
+    color: var(--color-text-body);
+}
+
+.language-switcher .active-lang {
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-secondary);
+}
+
+
+/* 3. BUTTONS (CTA) */
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    transition: transform 0.3s, opacity 0.3s, background-color 0.3s;
+    border: 2px solid transparent;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: #00332e;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    border-color: var(--color-secondary);
+}
+
+.btn-secondary:hover {
+    background-color: #ffda6a;
+    transform: translateY(-2px);
+}
+
+.cta-buttons {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: center;
+}
+
+
+/* 4. HERO SECTION (INDEX.HTML) - SLIDER BACKGROUND */
+
+.hero-index {
+    position: relative;
+    overflow: hidden;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--color-white);
+    background-color: var(--color-dark-gray);
+}
+
+#hero-slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 1;
+    transition: background-image 1.5s ease-in-out;
+    z-index: 0;
+}
+
+
+/* Layer overlay agar teks di atas gambar lebih mudah dibaca */
+
+.hero-index::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    /* Overlay 60% Hitam */
+    z-index: 1;
+}
+
+.hero-index .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+}
+
+.hero-index h1 {
+    color: var(--color-white);
+    font-size: 3.5em;
+    margin-bottom: var(--spacing-sm);
+    text-shadow: 0 0 10px rgba(0, 0, 0, 1), 0 0 5px rgba(0, 0, 0, 0.8);
+}
+
+.hero-index .tagline-hero {
+    color: var(--color-white);
+    font-size: 1.2em;
+    font-weight: 300;
+    margin-bottom: var(--spacing-lg);
+    text-shadow: 0 0 10px rgba(0, 0, 0, 1), 0 0 5px rgba(0, 0, 0, 0.8);
+}
+
+
+/* 5. FITUR UTAMA (INDEX.HTML) */
+
+.features-section {
+    padding: var(--spacing-xl) 0;
+    background-color: var(--color-light-gray);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-md);
+    text-align: center;
+}
+
+
+/* FIX: MEMASTIKAN TEPAT 3 KOLOM UNTUK FITUR DI DESKTOP (3x2) */
+
+@media (min-width: 900px) {
+    .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--spacing-lg);
+    }
+}
+
+
+/* END FIX */
+
+.feature-item {
+    background-color: var(--color-white);
+    padding: var(--spacing-md);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: var(--spacing-sm);
+}
+
+.feature-item h3 {
+    color: var(--color-primary);
+    font-size: 1.25em;
+    margin-bottom: var(--spacing-xs);
+}
+
+.feature-item p {
+    font-size: 0.95em;
+    /* Teks dalam fitur harus gelap */
+    color: var(--color-text-body);
+}
+
+
+/* 6. SLIDER KAMAR/GALERI (INDEX.HTML & ABOUT.HTML) */
+
+.our-rooms-section,
+.gallery-section {
+    padding: var(--spacing-xl) 0;
+}
+
+.room-category-wrapper {
+    margin-bottom: var(--spacing-xl);
+}
+
+.room-header {
+    margin-bottom: var(--spacing-md);
+}
+
+.room-header h3 {
+    font-size: 1.8em;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.room-header p {
+    color: var(--color-text-body);
+    font-style: italic;
+    font-size: 1em;
+}
+
+.slider-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+}
+
+.room-slide {
+    flex-shrink: 0;
+    width: 100%;
+    user-select: none;
+    position: relative;
+}
+
+.slide-image-full {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Navigasi Slider */
+
+.prev-slide,
+.next-slide {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: var(--color-white);
+    border: none;
+    padding: 15px 10px;
+    cursor: pointer;
+    font-size: 20px;
+    z-index: 10;
+    transition: background-color 0.3s;
+}
+
+.prev-slide:hover,
+.next-slide:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.prev-slide {
+    left: 0;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.next-slide {
+    right: 0;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+
+/* Dots Indikator */
+
+.slider-dots {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: var(--spacing-xs);
+    z-index: 10;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.dot:hover,
+.dot.active {
+    background-color: var(--color-secondary);
+    transform: scale(1.2);
+}
+
+
+/* 7. TESTIMONIALS (INDEX.HTML) */
+
+.testimonial-section {
+    background-color: var(--color-light-gray);
+    padding: var(--spacing-xl) 0;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.testimonial-card {
+    background-color: var(--color-white);
+    padding: var(--spacing-md);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    border-top: 5px solid var(--color-secondary);
+}
+
+.testimonial-card blockquote {
+    font-style: italic;
+    color: var(--color-dark-gray);
+    margin-bottom: var(--spacing-sm);
+    font-size: 1.1em;
+}
+
+.testimonial-card .author {
+    text-align: right;
+    font-weight: bold;
+    color: var(--color-primary);
+    font-size: 0.9em;
+}
+
+
+/* 8. CTA BANNER */
+
+.cta-banner {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: var(--spacing-lg) var(--spacing-md);
+    text-align: center;
+    border-radius: 10px;
+    margin: var(--spacing-xl) auto;
+    box-shadow: 0 8px 20px rgba(0, 77, 64, 0.3);
+}
+
+.cta-banner h2 {
+    color: var(--color-white);
+    margin-bottom: var(--spacing-sm);
+}
+
+.cta-banner p {
+    font-size: 1.1em;
+    margin-bottom: var(--spacing-md);
+}
+
+
+/* 9. FOOTER */
+
+footer {
+    background-color: var(--color-dark-gray);
+    color: var(--color-light-gray);
+    padding-top: var(--spacing-xl);
+}
+
+footer a {
+    color: var(--color-secondary);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+    padding-bottom: var(--spacing-lg);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-content h3 {
+    color: var(--color-white);
+    border-bottom: 2px solid var(--color-secondary);
+    padding-bottom: var(--spacing-xs);
+    margin-bottom: var(--spacing-md);
+    font-size: 1.4em;
+}
+
+.footer-info,
+.footer-contact,
+.footer-social {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-social .social-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.footer-social .social-list p {
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+.footer-social .social-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: var(--spacing-sm);
+    filter: invert(100%);
+}
+
+.footer-social a {
+    color: var(--color-light-gray);
+    font-size: 1em;
+}
+
+.footer-social a:hover {
+    color: var(--color-secondary);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: var(--spacing-md) 0;
+    font-size: 0.8em;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+
+/* =================================================== */
+
+
+/* ABOUT.HTML SPECIFIC STYLING */
+
+
+/* =================================================== */
+
+
+/* ======================================= */
+
+
+/* 10. HERO SECTION (ABOUT.HTML) - PERBAIKAN TOTAL */
+
+
+/* ======================================= */
+
+.hero-about {
+    /* Pastikan padding cukup untuk konten */
+    padding: 180px 0;
+    position: relative;
+    color: var(--color-white);
+    text-align: center;
+    overflow: hidden;
+    min-height: 550px;
+    /* Hero section ini yang menentukan tingginya */
+}
+
+
+/* KUNCI PERBAIKAN 1: Menargetkan latar belakang Halaman About secara spesifik dengan ID. */
+
+
+/* Ini akan mengalahkan semua aturan slideshow di halaman Home */
+
+
+/* 🔥 PERBAIKAN KRUSIAL GAMBAR STATIS DAN MENGHENTIKAN SLIDESHOW */
+
+.hero-about #hero-slider-about,
+.hero-about #hero-slider {
+    /* Target kedua ID untuk antisipasi ID salah di HTML */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('assets/hero-about-bg.jpg') !important;
+    /* Force static image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* MATIKAN ANIMASI/TRANSISI DENGAN TEPAT */
+    animation: none !important;
+    transition: none !important;
+    /* MENGHENTIKAN EFEK FADE SLIDESHOW JS/CSS */
+    z-index: 0;
+}
+
+
+/* KUNCI PERBAIKAN 2: Memastikan OVERLAY muncul di atas gambar tapi di bawah teks */
+
+
+/* Ini akan membuat teks putih 'Our Story' dan 'Lovina' terbaca */
+
+.hero-about .slideshow-bg::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Hitam dengan transparansi 60% */
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+
+/* KUNCI PERBAIKAN 3: Memastikan TEKS berada di lapisan Paling Depan */
+
+.hero-about .hero-content {
+    position: relative;
+    z-index: 2;
+    /* HARUS LEBIH TINGGI DARI OVERLAY (1) */
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+/* Tambahkan sedikit bayangan agar teks benar-benar jelas */
+
+.hero-about h1,
+.hero-about p {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+    color: var(--color-white);
+    /* PERBAIKAN: Memastikan teks paragraf juga putih */
+}
+
+
+/* 11. STORY & MISSION (ABOUT.HTML) */
+
+.two-column-layout {
+    display: flex;
+    align-items: flex-start;
+    /* Pastikan konten rata atas */
+    gap: var(--spacing-lg);
+    /* Mengurangi gap sedikit */
+    margin-bottom: var(--spacing-xl);
+    width: 100%;
+    /* Memastikan kontainer mengisi penuh */
+}
+
+.two-column-layout .content-text {
+    flex: 1;
+    min-width: 45%;
+    /* Menjamin teks mendapatkan minimal 45% lebar */
+    padding: 0;
+    /* Hapus padding tambahan yang mengganggu */
+    text-align: justify;
+}
+
+.two-column-layout .content-image {
+    flex: 1;
+    min-width: 45%;
+    /* Menjamin gambar mendapatkan minimal 45% lebar */
+    max-width: 50%;
+    /* Memastikan gambar tidak terlalu besar */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.two-column-layout img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.reverse-columns {
+    flex-direction: row-reverse;
+}
+
+
+/* PERBAIKAN KHUSUS UNTUK PARAGRAF AGAR TIDAK TERGANTUNG PADA content-text */
+
+.story-section p {
+    text-align: justify !important;
+    /* Kekuatan penuh justify */
+    margin-bottom: 1em;
+    /* Jarak antar paragraf (jika ada lebih dari satu) */
+}
+
+
+/* Responsiveness untuk tampilan mobile (di @media max-width: 992px) */
+
+@media (max-width: 992px) {
+    .two-column-layout {
+        flex-direction: column;
+        gap: var(--spacing-lg);
+    }
+    .two-column-layout .content-text,
+    .two-column-layout .content-image {
+        min-width: 100%;
+        max-width: 100%;
+    }
+}
+
+
+/* 12. CORE VALUES & TEAM SECTION (ABOUT.HTML) */
+
+.core-values-section {
+    padding: var(--spacing-xl) 0;
+    background-color: var(--color-light-gray);
+}
+
+
+/* FIX UNTUK CORE VALUES (2x2) */
+
+.core-values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: var(--spacing-md);
+    text-align: center;
+}
+
+@media (min-width: 900px) {
+    .core-values-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-lg);
+    }
+}
+
+
+/* END FIX CORE VALUES */
+
+
+/* OUR TEAM SECTION */
+
+.our-team-section {
+    background-color: var(--color-white);
+    padding: var(--spacing-xl) 0;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .team-grid {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 900px;
+        margin: 0 auto;
+    }
+}
+
+.team-member {
+    background-color: var(--color-light-gray);
+    padding: var(--spacing-md);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.team-member img {
+    width: 100%;
+    max-width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: var(--spacing-sm);
+    border: 3px solid var(--color-secondary);
+}
+
+.team-member h4 {
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xs);
+    font-size: 1.2em;
+}
+
+
+/* 13. GALLERY SECTION (ABOUT.HTML) */
+
+
+/* Menggunakan styling slider yang sama dengan bagian rooms (our-rooms-section) */
+
+
+/* =================================================== */
+
+
+/* CONTACT.HTML SPECIFIC STYLING */
+
+
+/* =================================================== */
+
+
+/* 14. CONTACT GRID */
+
+.contact-hero-section {
+    padding-bottom: var(--spacing-lg);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.contact-card {
+    background-color: var(--color-light-gray);
+    padding: var(--spacing-lg);
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s;
+}
+
+.contact-card:hover {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-secondary);
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    margin-bottom: var(--spacing-sm);
+}
+
+.contact-card h3 {
+    color: var(--color-primary);
+    font-size: 1.5em;
+    margin-bottom: var(--spacing-sm);
+}
+
+.contact-card p {
+    margin-bottom: var(--spacing-md);
+    font-weight: bold;
+    /* Teks di card harus gelap */
+    color: var(--color-text-body);
+}
+
+
+/* 15. MAP SECTION */
+
+.map-section {
+    padding-top: 0;
+}
+
+.map-section iframe {
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/* 16. FAQ SECTION (6 ITEM) - DENGAN ACCORDION STYLING */
+
+.faq-section {
+    background-color: var(--color-light-gray);
+}
+
+.faq-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.faq-item {
+    background-color: var(--color-white);
+    padding: var(--spacing-md);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid var(--color-accent);
+}
+
+.faq-item h3 {
+    color: var(--color-primary);
+    font-size: 1.25em;
+    margin-bottom: var(--spacing-xs);
+    cursor: pointer;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.logo h1 {
-    font-size: 28px;
-    font-weight: bold;
-    margin-bottom: 5px;
+.faq-item .faq-icon {
+    font-size: 1.5em;
+    font-weight: 300;
+    transition: transform 0.3s;
+    color: var(--color-secondary);
+    margin-left: var(--spacing-sm);
 }
 
-.tagline {
-    font-size: 14px;
-    font-style: italic;
-    opacity: 0.9;
+.faq-item p {
+    font-size: 1em;
+    margin-top: var(--spacing-sm);
+    /* Teks FAQ harus gelap */
+    color: var(--color-text-body);
+    /* Kontrol display diatur oleh JS untuk efek accordion */
 }
 
 
-/* Navigation Menu */
+/* =================================================== */
 
-.nav-menu {
-    display: flex;
-    list-style: none;
-    gap: 30px;
-}
-
-.nav-menu li a {
-    color: white;
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: 500;
-    padding: 8px 16px;
-    border-radius: 5px;
-    transition: all 0.3s ease;
-}
-
-.nav-menu li a:hover {
-    background-color: rgba(255, 255, 255, 0.2);
-    transform: translateY(-2px);
-}
-
-.nav-menu li a.active {
-    background-color: rgba(255, 255, 255, 0.3);
-    font-weight: bold;
-}
-
-
-/* === HERO BANNER === */
-
-.hero-banner {
-    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('assets/hero-banner.jpg') center/cover no-repeat;
-    min-height: 500px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    color: white;
-    padding: 40px 20px;
-}
-
-.hero-content h2 {
-    font-size: 48px;
-    margin-bottom: 20px;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-}
-
-.hero-content p {
-    font-size: 20px;
-    margin-bottom: 30px;
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-
-/* === BUTTONS === */
-
-.btn-primary,
-.btn-secondary,
-.btn-small {
-    display: inline-block;
-    padding: 12px 30px;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-    transition: all 0.3s ease;
-    cursor: pointer;
-    border: none;
-    font-size: 16px;
-}
-
-.btn-primary {
-    background-color: #2c5f2d;
-    color: white;
-}
-
-.btn-primary:hover {
-    background-color: #1f4520;
-    transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(44, 95, 45, 0.4);
-}
-
-.btn-secondary {
-    background-color: white;
-    color: #2c5f2d;
-    border: 2px solid #2c5f2d;
-}
-
-.btn-secondary:hover {
-    background-color: #2c5f2d;
-    color: white;
-    transform: translateY(-3px);
-}
-
-.btn-small {
-    padding: 8px 20px;
-    font-size: 14px;
-}
-
-.btn-full {
-    width: 100%;
-}
-
-.btn-whatsapp {
-    background-color: #25D366;
-    color: white;
-    padding: 12px 30px;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-    display: inline-block;
-    transition: all 0.3s ease;
-}
-
-.btn-whatsapp:hover {
-    background-color: #1fb855;
-    transform: translateY(-3px);
-}
-
-.btn-booking {
-    background-color: #003580;
-    color: white;
-    padding: 12px 30px;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-    display: inline-block;
-    transition: all 0.3s ease;
-}
-
-.btn-booking:hover {
-    background-color: #002451;
-    transform: translateY(-3px);
-}
-
-.btn-contact {
-    background-color: #ff6b6b;
-    color: white;
-    padding: 12px 30px;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-    display: inline-block;
-    transition: all 0.3s ease;
-}
-
-.btn-contact:hover {
-    background-color: #ee5252;
-    transform: translateY(-3px);
-}
-
-
-/* === MAIN CONTENT SECTIONS === */
-
-main {
-    padding: 40px 0;
-}
-
-section {
-    margin-bottom: 60px;
-}
-
-section h2 {
-    font-size: 32px;
-    color: #000000;
-    margin-bottom: 20px;
-    text-align: center;
-}
-
-section p {
-    margin-bottom: 15px;
-    text-align: justify;
-}
-
-
-/* === PAGE HEADER === */
-
-.page-header {
-    background: linear-gradient(135deg, #000000 0%, #bcc9aa 100%);
-    color: white;
-    padding: 60px 20px;
-    text-align: center;
-}
-
-.page-header h1 {
-    font-size: 42px;
-    margin-bottom: 10px;
-}
-
-.page-header p {
-    font-size: 30px;
-    opacity: 0.9;
-}
-
-
-/* === WELCOME SECTION === */
-
-.welcome-section {
-    background-color: white;
-    padding: 40px;
-    border-radius: 10px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-    text-align: center;
-}
-
-
-/* === ROOM GRID === */
-
-.room-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
-    margin-top: 30px;
-}
-
-.room-card {
-    background-color: white;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
-    transition: all 0.3s ease;
-    position: relative;
-}
-
-.room-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-}
-
-.room-card.featured {
-    border: 3px solid #2c5f2d;
-}
-
-.room-image {
-    height: 200px;
-    background: linear-gradient(135deg, #97bc62 0%, #2c5f2d 100%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.room-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.room-card h3 {
-    padding: 20px;
-    color: #2c5f2d;
-    font-size: 22px;
-}
-
-.room-card p {
-    padding: 0 20px;
-    text-align: center;
-}
-
-.room-features {
-    list-style: none;
-    padding: 20px;
-}
-
-.room-features li {
-    padding: 8px 0;
-    border-bottom: 1px solid #eee;
-}
-
-.room-features li:last-child {
-    border-bottom: none;
-}
-
-.badge {
-    position: absolute;
-    top: 15px;
-    right: 15px;
-    background-color: #ff6b6b;
-    color: white;
-    padding: 5px 15px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-
-/* === FACILITIES GRID === */
-
-.facilities-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 30px;
-    margin-top: 30px;
-}
-
-.facility-item {
-    background-color: white;
-    padding: 30px;
-    border-radius: 10px;
-    text-align: center;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-    transition: all 0.3s ease;
-}
-
-.facility-item:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-}
-
-.facility-icon {
-    font-size: 50px;
-    margin-bottom: 15px;
-}
-
-.facility-item h3 {
-    color: #2c5f2d;
-    margin-bottom: 10px;
-}
-
-
-/* === TWO COLUMN LAYOUT === */
-
-.two-column-layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    align-items: center;
-    margin-top: 30px;
-}
-
-.column-text,
-.column-image,
-.column-list {
-    padding: 20px;
-}
-
-.column-image img {
-    width: 100%;
-    border-radius: 10px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
-}
-
 
-/* === LISTS === */
-
-.benefits-list,
-.styled-list {
-    list-style-position: inside;
-    padding: 20px;
-}
-
-.benefits-list li,
-.styled-list li {
-    padding: 10px 0;
-    border-bottom: 1px solid #eee;
-}
-
-.benefits-list li:last-child,
-.styled-list li:last-child {
-    border-bottom: none;
-}
-
-
-/* === TABLES === */
-
-.table-responsive {
-    overflow-x: auto;
-    margin-top: 20px;
-}
-
-.info-table {
-    width: 100%;
-    border-collapse: collapse;
-    background-color: white;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-.info-table thead {
-    background-color: #2c5f2d;
-    color: white;
-}
-
-.info-table th,
-.info-table td {
-    padding: 15px;
-    text-align: left;
-    border-bottom: 1px solid #ddd;
-}
-
-.info-table tbody tr:hover {
-    background-color: #f1f8f4;
-}
-
-.info-table .featured-row {
-    background-color: #e8f5e9;
-    font-weight: bold;
-}
-
-
-/* === CONTACT SECTION === */
-
-.contact-cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 30px;
-    margin-top: 30px;
-}
-
-.contact-card {
-    background-color: white;
-    padding: 30px;
-    border-radius: 10px;
-    text-align: center;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
-    transition: all 0.3s ease;
-}
-
-.contact-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-}
-
-.contact-icon {
-    font-size: 50px;
-    margin-bottom: 15px;
-}
-
-.contact-card h3 {
-    color: #2c5f2d;
-    margin-bottom: 10px;
-}
-
-
-/* === CONTACT FORM === */
-
-.contact-form-section .two-column-layout {
-    align-items: start;
-}
-
-.form-container {
-    background-color: white;
-    padding: 40px;
-    border-radius: 10px;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
-}
-
-.contact-form .form-group {
-    margin-bottom: 20px;
-}
-
-.contact-form label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: 600;
-    color: #333;
-}
-
-.required {
-    color: #ff6b6b;
-}
-
-.contact-form input[type="text"],
-.contact-form input[type="email"],
-.contact-form input[type="tel"],
-.contact-form input[type="date"],
-.contact-form select,
-.contact-form textarea {
-    width: 100%;
-    padding: 12px;
-    border: 2px solid #ddd;
-    border-radius: 5px;
-    font-size: 14px;
-    transition: all 0.3s ease;
-}
-
-.contact-form input:focus,
-.contact-form select:focus,
-.contact-form textarea:focus {
-    outline: none;
-    border-color: #2c5f2d;
-    box-shadow: 0 0 5px rgba(44, 95, 45, 0.3);
-}
-
-.checkbox-group {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.checkbox-group input[type="checkbox"] {
-    width: auto;
-}
-
-.checkbox-group label {
-    margin-bottom: 0;
-    font-weight: normal;
-}
-
-
-/* === MAP CONTAINER === */
-
-.map-container {
-    background-color: white;
-    padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
-}
-
-.address-box,
-.direction-box {
-    background-color: #f8f9fa;
-    padding: 20px;
-    border-radius: 5px;
-    margin-bottom: 20px;
-}
-
-.address-box h3,
-.direction-box h3 {
-    color: #2c5f2d;
-    margin-bottom: 15px;
-}
-
-.map-embed {
-    margin: 20px 0;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-}
-
-.map-embed img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-}
-
-.map-note {
-    text-align: center;
-    margin-top: 10px;
-    color: #666;
-}
-
-.direction-list {
-    list-style-position: inside;
-    padding-left: 0;
-}
-
-.direction-list li {
-    padding: 8px 0;
-}
-
-
-/* === FAQ SECTION === */
-
-.faq-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
-    margin-top: 30px;
-}
-
-.faq-item {
-    background-color: white;
-    padding: 25px;
-    border-radius: 10px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-    border-left: 4px solid #2c5f2d;
-}
-
-.faq-item h3 {
-    color: #2c5f2d;
-    margin-bottom: 10px;
-    font-size: 18px;
-}
-
-
-/* === INFO BOX === */
-
-.info-box {
-    background-color: white;
-    padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
-    margin-top: 20px;
-}
-
-
-/* === CTA SECTIONS === */
-
-.quick-contact,
-.cta-section,
-.cta-banner {
-    background: linear-gradient(135deg, #2c5f2d 0%, #97bc62 100%);
-    padding: 50px 30px;
-    border-radius: 10px;
-    text-align: center;
-    color: white;
-}
-
-.quick-contact h2,
-.cta-section h2,
-.cta-banner h2 {
-    color: white;
-    margin-bottom: 15px;
-}
-
-.quick-contact p,
-.cta-banner p {
-    font-size: 18px;
-    margin-bottom: 25px;
-}
-
-.contact-buttons,
-.cta-buttons {
-    display: flex;
-    gap: 20px;
-    justify-content: center;
-    flex-wrap: wrap;
-}
-
-.cta-box {
-    background-color: white;
-    padding: 50px;
-    border-radius: 10px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-    text-align: center;
-}
-
-.cta-box h2 {
-    color: #2c5f2d;
-}
-
-
-/* === FOOTER === */
-
-footer {
-    background-color: #1f4520;
-    color: white;
-    padding: 40px 0 20px;
-    margin-top: 60px;
-}
-
-.footer-content {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 40px;
-    margin-bottom: 30px;
-}
-
-.footer-info h3,
-.footer-contact h3 {
-    margin-bottom: 15px;
-    font-size: 20px;
-}
-
-.footer-info p,
-.footer-contact p {
-    line-height: 1.8;
-}
-
-.footer-bottom {
-    text-align: center;
-    padding-top: 20px;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-.footer-bottom p {
-    font-size: 14px;
-    opacity: 0.8;
-}
+/* RESPONSIVENESS */
 
 
-/* === RESPONSIVE DESIGN === */
+/* =================================================== */
 
-@media screen and (max-width: 768px) {
+@media (max-width: 992px) {
+    /* Umum */
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+    h2 {
+        font-size: 2em;
+    }
     /* Header */
-    header .container {
+    .header-content-wrapper {
         flex-direction: column;
-        gap: 20px;
+        text-align: center;
+    }
+    .logo-group {
+        margin-bottom: var(--spacing-md);
+    }
+    nav {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
     .nav-menu {
-        flex-direction: column;
-        gap: 10px;
-        text-align: center;
+        justify-content: center;
+        margin-bottom: var(--spacing-sm);
     }
     /* Hero */
-    .hero-content h2 {
-        font-size: 32px;
+    .hero-index {
+        height: 80vh;
     }
-    .hero-content p {
-        font-size: 16px;
-    }
-    /* Two Column Layout */
-    .two-column-layout {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-    /* Room Grid */
-    .room-grid {
-        grid-template-columns: 1fr;
-    }
-    /* Facilities Grid */
-    .facilities-grid {
-        grid-template-columns: 1fr;
-    }
-    /* Contact Buttons */
-    .contact-buttons,
+    /* Style Khusus Tombol CTA di Hero */
     .cta-buttons {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+    }
+    /* Tombol Sekunder di Hero agar transparan dan border putih */
+    .btn-secondary {
+        background-color: transparent;
+        color: var(--color-white);
+        border-color: var(--color-white);
+    }
+    .btn-secondary:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+        border-color: var(--color-white);
+        transform: translateY(-2px);
+    }
+    /* About.html - Story & Mission */
+    .two-column-layout {
+        flex-direction: column;
+        gap: var(--spacing-lg);
+    }
+    .reverse-columns {
         flex-direction: column;
     }
-    /* Footer */
-    .footer-content {
+    .two-column-layout .content-text {
+        padding-right: 0;
+    }
+    /* Contact.html - FAQ */
+    .faq-list {
         grid-template-columns: 1fr;
-        text-align: center;
     }
-    /* Tables */
-    .info-table {
-        font-size: 12px;
-    }
-    .info-table th,
-    .info-table td {
-        padding: 10px 5px;
-    }
-    /* Sections */
-    section h2 {
-        font-size: 26px;
-    }
-    .page-header h1 {
-        font-size: 32px;
+    /* Mobile view for Core Values */
+    .core-values-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     }
 }
 
-@media screen and (max-width: 480px) {
-    /* Container */
-    .container {
-        padding: 0 15px;
+@media (max-width: 600px) {
+    /* Footer */
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
     }
-    /* Logo */
-    .logo h1 {
-        font-size: 22px;
+    .footer-content h3 {
+        margin-top: var(--spacing-md);
+        border-bottom: none;
     }
-    /* Hero Banner */
-    .hero-banner {
-        min-height: 400px;
+    .footer-social .social-list {
+        align-items: center;
     }
-    .hero-content h2 {
-        font-size: 26px;
+    /* Slider Height */
+    .slide-image-full {
+        height: 300px;
     }
-    /* Buttons */
-    .btn-primary,
-    .btn-secondary {
-        padding: 10px 20px;
-        font-size: 14px;
+    /* Grid di mobile 1 kolom */
+    .features-grid,
+    .core-values-grid,
+    .team-grid {
+        grid-template-columns: 1fr;
     }
-    /* Form Container */
-    .form-container {
-        padding: 20px;
+    /* Perbaikan justify di mobile - PENTING */
+    .two-column-layout .content-text,
+    .story-section p {
+        text-align: justify !important;
     }
-    /* CTA Box */
-    .cta-box {
-        padding: 30px 20px;
+    .hero-content {
+        padding: var(--spacing-md);
+        border-radius: 10px;
+    }
+    .hero-content h1,
+    .hero-content .tagline-hero {
+        text-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
     }
 }
